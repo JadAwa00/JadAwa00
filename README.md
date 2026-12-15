@@ -5,7 +5,7 @@
 **Étudiant en 2e année de BTS SIO — Option SLAM**  
 *Développement logiciel, applications web & traitement de données*
 
-[LinkedIn](www.linkedin.com/in/jad-awaiye-7a9580386) · [Email](mailto:Jadawaiye@gmail.com)
+[Email](mailto:Jadawaiye@gmail.com)
 
 </div>
 
