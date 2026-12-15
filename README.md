@@ -46,7 +46,7 @@ En 2e année de **BTS SIO option SLAM** (Solutions Logicielles et Applications M
 | Projet | Description | Stack |
 | :--- | :--- | :--- |
 | **[Scanner-de-port-Python](https://github.com/JadAwa00/Scanner-de-port-Python)** | Outil CLI permettant d'analyser les ports ouverts d'une cible réseau. | Python |
-| **[Position-de-l-ISS-en-temps-r-el](https://github.com/JadAwa00/Position-de-l-ISS-en-temps-r-el)** | Suivi en direct de la Station Spatiale Internationale via API. | JavaScript, API |
+| **[prologin-xss-security](https://github.com/JadAwa00/prologin-xss-security)** | Support de présentation et démonstration technique interactive (PoC) sur la sécurisation contre les failles XSS pour PROLOGIN. Le projet sépare le diaporama (définition, mécanisme en 4 étapes, enjeux, défense en profondeur et déploiement progressif d'une politique CSP) . | JavaScript, HTML/CSS |
 | **[affichage-donnees-api](https://github.com/JadAwa00/affichage-donnees-api)** | Récupération et affichage dynamique de données externes. | JavaScript, HTML/CSS |
 | **[Projet-StageLog](https://github.com/joshuajeffredo-gif/Projet-StageLog)** | Solution de suivi de stage BTS SIO SLAM (journal de missions, compétences et validation) avec double client et base MariaDB. | PHP (MVC), C# (.NET), HTML/CSS, SQL/MariaDB |
 
