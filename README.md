@@ -52,8 +52,3 @@ En 2e année de **BTS SIO option SLAM** (Solutions Logicielles et Applications M
 
 ---
 
-<div align="center">
-
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=JadAwa00&show_icons=true&theme=github_dark&hide_border=true)
-
-</div>
